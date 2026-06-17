@@ -1,0 +1,26 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local study materials, usually private or course copyrighted
+study_materials/**/*.pdf
+study_materials/**/*.pptx
+study_materials/**/*.docx
+
+# Optional generated files
+outputs/*.md
+outputs/*.txt
+
+# IDE
+.vscode/
+.DS_Store

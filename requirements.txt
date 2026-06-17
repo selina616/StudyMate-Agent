@@ -1,0 +1,5 @@
+openai
+python-dotenv
+python-pptx
+python-docx
+pypdf
